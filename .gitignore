@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.DS_Store
+
+# Raw order exports and generated reports can contain customer data - keep them out of Git
+*.csv
+*.xlsx
